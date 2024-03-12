@@ -11,6 +11,6 @@ V1.0 ( Saat ini )
 * fitur dokumen yang di share dari ISP ke Reseller
 * Whatsapp Bot khusus untuk pelanggan
 
-V2.0 ( On GOing )
+V2.0 ( Developing )
 * menambahkan beberapa mikrotik API (tidak hanya 1)
 * menambahkan Payent Gateway dari Xendit
