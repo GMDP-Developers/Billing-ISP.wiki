@@ -1,0 +1,16 @@
+# Update Versi Ebilling
+
+V1.0 ( Saat ini )
+* pengelolaan Admin ISP, Reseller, Pegawai Reseller, dan Pelanggan (dari ISP dan Reseller)
+* fitur pengelompokan pelanggan berdasarkan site (wilayah)
+* fitur prabayar dan pascabayar
+* fitur payment gateway dari FLIP For Bussiness
+* 1 Mikrotik API
+* peringatan first time setup
+* fitur penghasilan dan BHP, USO, KSO bagi Reseller
+* fitur dokumen yang di share dari ISP ke Reseller
+* Whatsapp Bot khusus untuk pelanggan
+
+V2.0 ( On GOing )
+* menambahkan beberapa mikrotik API (tidak hanya 1)
+* menambahkan Payent Gateway dari Xendit
