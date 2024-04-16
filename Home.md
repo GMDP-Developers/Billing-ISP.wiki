@@ -5,7 +5,7 @@
 * First Time Setup / Langkah Awal Ebilling
 > * Site / Wilayah (Opsional)
 > * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Menambahkan-Teknisi">Menambahkan Teknisi</a> (WAJIB)
-> * Menambahkan Layanan Paket Internet (WAJIB)
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Menambahkan-Layanan-Paket-Internet">Menambahkan Layanan Paket Internet</a> (WAJIB)
 * Setelah First Time Setup terisi, Langkah Selanjutnya :
 > * Input Pelanggan Manual
 > * Input Pelanggan Otomatis
