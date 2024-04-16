@@ -10,11 +10,27 @@
 > * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Input-Pelanggan-Manual">Input Pelanggan Manual</a>
 > * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Input-Pelanggan-Otomatis">Input Pelanggan Otomatis</a>
 
-* Penjelasan Menu
-> * Pelanggan
-> *
-> *
-> *
-> *
-> *
-> *
+* Penjelasan Menu Master
+> * <a href="">Pelanggan</a>
+> * <a href="">Paket</a>
+> * <a href="">Site</a>
+> * <a href="">Karyawan</a>
+> * <a href="">Penghasilan</a>
+> * <a href="">BHP/USO & KSO</a>
+> * <a href="">Dokumen / Legalitas</a>
+
+* Penjelasan Menu Tagihan
+> * <a href="">Belum Dibayar</a>
+> * <a href="">Menunggu Konfirmasi</a>
+> * <a href="">Riwayat</a>
+
+* Penjelasan Menu Payment Gateway
+> * <a href="">Status</a>
+> * <a href="">Riwayat Pemasukan</a>
+> * <a href="">Pengaturan</a>
+
+* Penjelasan Menu Mikrotik
+> * <a href="">Pengaturan</a>
+
+* Penjelasan Menu Whatsapp
+> * <a href="">API</a>
