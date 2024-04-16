@@ -9,3 +9,12 @@
 * Setelah First Time Setup terisi, Langkah Selanjutnya :
 > * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Input-Pelanggan-Manual">Input Pelanggan Manual</a>
 > * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Input-Pelanggan-Otomatis">Input Pelanggan Otomatis</a>
+
+* Penjelasan Menu
+> * Pelanggan
+> *
+> *
+> *
+> *
+> *
+> *
