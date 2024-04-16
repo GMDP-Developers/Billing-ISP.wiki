@@ -11,26 +11,26 @@
 > * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Input-Pelanggan-Otomatis">Input Pelanggan Otomatis</a>
 
 * Penjelasan Menu Master
-> * <a href="">Pelanggan</a>
-> * <a href="">Paket</a>
-> * <a href="">Site</a>
-> * <a href="">Karyawan</a>
-> * <a href="">Penghasilan</a>
-> * <a href="">BHP/USO & KSO</a>
-> * <a href="">Dokumen / Legalitas</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Pelanggan">Pelanggan</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Paket">Paket</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Site">Site</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Karyawan">Karyawan</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Penghasilan">Penghasilan</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/BHP-USO-KSO">BHP/USO & KSO</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Dokumen-atau-Legalitas">Dokumen / Legalitas</a>
 
 * Penjelasan Menu Tagihan
-> * <a href="">Belum Dibayar</a>
-> * <a href="">Menunggu Konfirmasi</a>
-> * <a href="">Riwayat</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Belum-Dibayar">Belum Dibayar</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Menunggu-Konfirmasi">Menunggu Konfirmasi</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Riwayat">Riwayat</a>
 
 * Penjelasan Menu Payment Gateway
-> * <a href="">Status</a>
-> * <a href="">Riwayat Pemasukan</a>
-> * <a href="">Pengaturan</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Status-Flip">Status</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Riwayat-Pemasukan">Riwayat Pemasukan</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Pengaturan-Flip">Pengaturan</a>
 
 * Penjelasan Menu Mikrotik
-> * <a href="">Pengaturan</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Pengaturan-Mikrotik">Pengaturan</a>
 
 * Penjelasan Menu Whatsapp
-> * <a href="">API</a>
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/API-Whatsapp">API</a>
