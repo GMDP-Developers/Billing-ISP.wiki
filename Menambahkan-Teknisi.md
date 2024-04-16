@@ -9,5 +9,5 @@
 <img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/39df19cd-a741-4aae-af7a-e48f5e10a160' width='600px'> </br>
 * #### Pilih Jabatan Teknisi atau sesuaikan dengan kebutuhan
 <img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/181b43a3-6947-4b36-a97a-c2c77b8a0168' width='600px'> </br>
-* Anda juga dapat menambahkan teknisi kedalam Site / Wilayah tertentu
-* Jika Form sudah terisi dengan benar, silahkan pilih Simpan
+* #### Anda juga dapat menambahkan teknisi kedalam Site / Wilayah tertentu
+* #### Jika Form sudah terisi dengan benar, silahkan pilih Simpan
