@@ -6,3 +6,31 @@ First Time Setup :
  - [[Menambahkan Teknisi]]
  - [[Menambahkan Layanan Paket Internet]]
 
+Penambahan Pelanggan : 
+ - [[Input Pelanggan Manual]]
+ - [[Input Pelanggan Otomatis]]
+
+Penjelasan Menu Master
+ - [[Pelanggan]]
+ - [[Paket]]
+ - [[Site]]
+ - [[Karyawan]]
+ - [[Penghasilan]]
+ - [[BHP USO KSO]]
+ - [[Dokumen atau Legalitas]]
+
+Penjelasam Menu Tagihan : 
+ - [[Belum Dibayar]]
+ - [[Menunggu Konfirmasi]]
+ - [[Riwayat]]
+
+Penjelasam Menu Payment Gateway : 
+ - [[Status Flip]]
+ - [[Riwayat Pemasukan]]
+ - [[Pengaturan Flip]]
+
+Penjelasam Menu Mikrotik : 
+ - [[Pengaturan Mikrotik]]
+
+Penjelasam Menu Whatsapp : 
+ - [[API Whatsapp]]
