@@ -5,6 +5,8 @@ Bagi **Reseller** atau **Mitra** yang ingin menggunakan layanan **Ebilling** sil
 * #### Pilih **Daftar Akun**
 * #### Isi dan Lengkapi semua data informasi pada form pendaftaran akun
 <img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/01b26dd7-e46f-4353-92d6-db21e0be989c' width='600px'> </br>
+* #### Contoh Pengisian Garis lintang, Silahkan cari alamat wilayah anda dengan menggunakan pencarian, dan pilih salah satu hasil dari wilayah tersebut. anda dapat menggeser point maps menggunakan mouse ke tempat dimana wilayan anda berada
+<img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/39df19cd-a741-4aae-af7a-e48f5e10a160' width='600px'> </br>
 * #### Pastikan Formulir Keanggotaan dan Dokumen Kesanggupan di isi dengan benar (Admin GMDP akan melakukan verifikasi secara manual, untuk memastikan bahwa akun yang didaftarkan benar benar milik Reseller atau Mitra GMDP)
 <img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/cee2e7e3-28dc-4e2c-8501-cba896b53935' width='600px'> </br>
 * #### Jika anda merasa pengisian form sudah benar dan lengkap, silahkan klik Simpan
