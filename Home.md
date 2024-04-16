@@ -8,4 +8,4 @@
 > * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Menambahkan-Layanan-Paket-Internet">Menambahkan Layanan Paket Internet</a> (WAJIB)
 * Setelah First Time Setup terisi, Langkah Selanjutnya :
 > * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Input-Pelanggan-Manual">Input Pelanggan Manual</a>
-> * Input Pelanggan Otomatis
+> * <a href="https://github.com/GMDP-Developers/Billing-ISP/wiki/Input-Pelanggan-Otomatis">Input Pelanggan Otomatis</a>
