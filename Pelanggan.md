@@ -1,4 +1,4 @@
-<img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/7fcb7969-bf49-4a58-beae-1311ca1609c8' width='600px'> </br>
+<img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/7fcb7969-bf49-4a58-beae-1311ca1609c8' width='1000px'>
 
 * Upload
   - Fitur Upload Pelanggan secara serentak menggunakan File Excel [[Input Pelanggan Otomatis]]
