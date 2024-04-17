@@ -34,3 +34,8 @@
 
 * Penjelasan Menu Whatsapp
 > * [API](https://github.com/GMDP-Developers/Billing-ISP/wiki/API-Whatsapp) (Beta)
+
+
+* Tagihan akan tergenerate otomatis
+  - **Prabayar** : Tagihan / Invoice akan di generate di awal bulan. Maka jika pelanggan sudah dirasa membayar diluar ebilling, silahkan pilih tombol **CASH** supaya tidak ada tagihan Outstanding pada pelanggan tersebut
+  - **Pascabayar** : Tagihan / Invoice akan di generate pada bulan berikutnya setelah pemakaian layanan internet. Jika pelanggan meminta perpanjangan waktu atau **DOUBLE** pembayaran, silahkan **UBAH STATUS KONEKSI** manual pelanggan tersebut menjadi aktif, namun pelanggat tersebut masih mempunyai tagihan / invoice yang belum dibayarkan pada menu **TAGIHAN BELUM DIBAYAR**
