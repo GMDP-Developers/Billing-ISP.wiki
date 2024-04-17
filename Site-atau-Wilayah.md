@@ -1,5 +1,5 @@
 ### Menu untuk mengisi data Site / Wilayah berada di Menu Site, seperti pada gambar.
-<img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/42a4a620-482b-46af-8837-5c0149c17bbe' width='1000px'> </br>
+<img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/42a4a620-482b-46af-8837-5c0149c17bbe' width='1000px'>
 
 * Pilih Menu **Site**
 
