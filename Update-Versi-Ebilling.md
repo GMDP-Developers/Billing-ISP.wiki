@@ -1,6 +1,6 @@
 # Update Versi Ebilling
 
-V1.0 ( Saat ini )
+V1.0
 * pengelolaan Admin ISP, Reseller, Pegawai Reseller, dan Pelanggan (dari ISP dan Reseller)
 * fitur pengelompokan pelanggan berdasarkan site (wilayah)
 * fitur prabayar dan pascabayar
@@ -10,6 +10,12 @@ V1.0 ( Saat ini )
 * fitur penghasilan dan BHP, USO, KSO bagi Reseller
 * fitur dokumen yang di share dari ISP ke Reseller
 * Whatsapp Bot khusus untuk pelanggan
+
+V1.1 ( Saat Ini )
+* Update Format Excel saat Upload Pelanggan. Sekarang anda dapat terhubung langsung dengan paket pada saat hanya dengan 1x import
+* Fitur Diskon dan Prorate
+* Penambahan Fitur Filter
+* Update Format Excel pada saat download laporan pelanggan
 
 V2.0 ( Developing )
 * menambahkan beberapa mikrotik API (tidak hanya 1)
