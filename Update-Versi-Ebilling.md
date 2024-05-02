@@ -1,6 +1,6 @@
 # Update Versi Ebilling
 
-V1.0
+V1.0 (Update Terakhir : 31 April 2024)
 * pengelolaan Admin ISP, Reseller, Pegawai Reseller, dan Pelanggan (dari ISP dan Reseller)
 * fitur pengelompokan pelanggan berdasarkan site (wilayah)
 * fitur prabayar dan pascabayar
@@ -11,7 +11,7 @@ V1.0
 * fitur dokumen yang di share dari ISP ke Reseller
 * Whatsapp Bot khusus untuk pelanggan
 
-V1.1 ( Developing )
+V1.1 ( Developing sampai hari ini)
 * Update Format Excel saat Upload Pelanggan. Sekarang anda dapat terhubung langsung dengan paket pada saat hanya dengan 1x import
 * Fitur Diskon dan Prorate
 * Penambahan Fitur Filter
