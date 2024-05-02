@@ -11,12 +11,12 @@ V1.0
 * fitur dokumen yang di share dari ISP ke Reseller
 * Whatsapp Bot khusus untuk pelanggan
 
-V1.1 ( Saat Ini )
+V1.1 ( Developing )
 * Update Format Excel saat Upload Pelanggan. Sekarang anda dapat terhubung langsung dengan paket pada saat hanya dengan 1x import
 * Fitur Diskon dan Prorate
 * Penambahan Fitur Filter
 * Update Format Excel pada saat download laporan pelanggan
 
-V2.0 ( Developing )
+V2.0 ( Target Berikutnya )
 * menambahkan beberapa mikrotik API (tidak hanya 1)
 * menambahkan Payent Gateway dari Xendit
