@@ -17,10 +17,10 @@
 > * [Input Pelanggan Otomatis](https://github.com/GMDP-Developers/Billing-ISP/wiki/Input-Pelanggan-Otomatis)
 
 * Tutorial Konfigurasi Mikrotik dengan Ebilling (PPPoE):
-> * [Menambah Mikrotik](https://github.com/GMDP-Developers/Billing-ISP/wiki/Input-Pelanggan-Manual)
-> * [Mengatur Profile Isolir](https://github.com/GMDP-Developers/Billing-ISP/wiki/Input-Pelanggan-Otomatis)
-> * [Mengatur Paket dengan Profile](https://github.com/GMDP-Developers/Billing-ISP/wiki/Input-Pelanggan-Otomatis)
-> * [Mengatur User Pelanggan](https://github.com/GMDP-Developers/Billing-ISP/wiki/Input-Pelanggan-Otomatis)
+> * [Menambah Mikrotik](https://github.com/GMDP-Developers/Billing-ISP/wiki/Menambah-Mikrotik)
+> * [Mengatur Profile Isolir](https://github.com/GMDP-Developers/Billing-ISP/wiki/Mengatur-Profile-Isolir)
+> * [Mengatur Paket dengan Profile](https://github.com/GMDP-Developers/Billing-ISP/wiki/Mengatur-Paket-dengan-Profile)
+> * [Mengatur User Pelanggan](https://github.com/GMDP-Developers/Billing-ISP/wiki/Mengatur-User-Pelanggan)
 
 
 ***
