@@ -7,11 +7,11 @@
 
 * Download **Template Excel** yang sudah disediakan
 
-<img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/50a4d3a4-25b0-4071-b917-f7cc938d3d7c' width='600px'>
+<img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/e320497e-3c1b-433c-a464-71bac5d0ae1b' width='600px'>
 
-* Buka File Excel dan input data pelanggan kedalam Excel sesuai dengan Format yang disediakan
+* Buka File Excel dan input data pelanggan kedalam Excel sesuai dengan Format yang disediakan (NIK, TLP, Email, NPWP boleh dikosongi)
 
-<img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/a9a927a2-c899-4e69-b63c-8cb7b705d63d' width='900px'>
+<img src='https://github.com/GMDP-Developers/Billing-ISP/assets/52855068/2a865870-18b9-48ed-be93-36034bd32d07' width='1200px'>
 
 > * Silahkan isi data pelanggan sesuai dengan format atau gambar diatas
 
