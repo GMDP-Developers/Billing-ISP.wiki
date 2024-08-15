@@ -62,5 +62,4 @@
 
 
 # Informasi Penting Saat Upload Pelanggan
-1. Anda tidak dapat upload pelanggan yang sama 2x, pastikan data yang ada saat ini anda upload 1x saja, dan data pelanggan terbaru berikutnya memilih opsi **Tambah Pelanggan** secara manual. Karena akan terjadi data Double jika anda Upload data yang sama 2x.
-2. Setelah anda upload pelanggan, Alamat dan Paket akan kosong. Anda perlu Edit satu persatu pelanggan anda untuk mengisi alamat dan paket layanan, karena Alamat pada sistem memiliki ID dan tidak dapat membaca teks alamat pada file format Excel. Namun Alamat pada format Excel akan kami arahkan kedalam Alamat Jalan/Gedung untuk mempermudah dalam mengedit alamat utama.
+1. Anda saat ini dapat mengupload data pelanggan lama tanpa khawatir data menjadi double. Yang perlu diperhatikan adalah jika terdapat ID Pelanggan yang sama, maka ID Pelanggan tersebut tidak akan terproses oleh sistem Ebilling
