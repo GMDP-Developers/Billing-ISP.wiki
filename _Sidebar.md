@@ -10,6 +10,12 @@ Penambahan Pelanggan :
  - [[Input Pelanggan Manual]]
  - [[Input Pelanggan Otomatis]]
 
+Tutorial Konfigurasi Mikrotik (PPPoE)
+ - [[Menambah Mikrotik]]
+ - [[Mengatur Profile Isolir]]
+ - [[Mengatur Paket dengan Profile]]
+ - [[Mengatur User Pelanggan]]
+
 Penjelasan Menu Master
  - [[Pelanggan]]
  - [[Paket]]
